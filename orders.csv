@@ -1,0 +1,13 @@
+date,customer,product,quantity
+2026-11-02,Acme,Widget,20
+2026-11-02,Bolt,Gadget,6
+2026-11-03,Cove,Gizmo,10
+2026-11-03,Acme,Gadget,8
+2026-11-03,Bolt,Widget,?
+2026-11-04,Dune,Gadget,4
+2026-11-04,Cove,Widget,15
+2026-11-04,Bolt,Gizmo,20
+2026-11-05,Acme,Gizmo,8
+2026-11-05,Dune,Widget,
+2026-11-05,Cove,Gadget,5
+2026-11-06,Dune,Gizmo,18

@@ -17,5 +17,5 @@
 
 
 # Test calls -- do not change these
-print(slow_reps('sales.db', 'East', 1))   # should print ['Brian Cole', 'Dana Ruiz', 'Evan Shah']
-print(slow_reps('sales.db', 'West', 2))   # should print ['Fay Lin', 'Gus Moreno']
+print(slow_reps('FinalExam2/sales.db', 'East', 1))   # should print ['Brian Cole', 'Dana Ruiz', 'Evan Shah']
+print(slow_reps('FinalExam2/sales.db', 'West', 2))   # should print ['Fay Lin', 'Gus Moreno']

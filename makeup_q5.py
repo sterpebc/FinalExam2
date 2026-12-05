@@ -20,4 +20,4 @@ sample_limits = {'Acme': 500, 'Bolt': 300, 'Cove': 400, 'Dune': 250, 'Echo': 100
 
 # Test call -- do not change this
 # Note that the order of the tuples in your returned list does not matter.
-print(over_limit_customers('orders.csv', sample_prices, sample_limits))   # should print [('Acme', 508.0), ('Bolt', 320.0), ('Dune', 253.0)]
+print(over_limit_customers('FinalExam2/orders.csv', sample_prices, sample_limits))   # should print [('Acme', 508.0), ('Bolt', 320.0), ('Dune', 253.0)]
